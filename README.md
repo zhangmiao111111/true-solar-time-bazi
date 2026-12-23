@@ -86,6 +86,10 @@ console.log(shichenFromSolarMinutes(res.solarMinutes));
 
 Maintained by **[CyberTaoist](https://cybertaoist.com)** — an English-language classical Chinese metaphysics, Yangsheng, and quiet-focus platform combining deterministic astronomical engines with classical texts (*Di Tian Sui*, *Qiong Tong Bao Jian*, *Jing Fang NaJia*, and *Huangdi Neijing*).
 
+## Companion Open Dataset
+
+- **CC0 Astronomical Dataset (1900–2100 Li Chun vs. Lunar New Year)**: [Web Table & JSON/CSV](https://cybertaoist.com/bazi/data/solar-year-boundaries) · [GitHub Repository](https://github.com/zhangmiao111111/chinese-solar-year-boundaries)
+
 ## License
 
 MIT
