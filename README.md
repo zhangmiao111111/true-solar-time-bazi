@@ -93,3 +93,10 @@ Maintained by **[CyberTaoist](https://cybertaoist.com)** — an English-language
 ## License
 
 MIT
+
+## Related CyberTaoist Research & Open Data
+
+- **Research Essay #1 — The Three-Boundary Problem in Digital BaZi**: https://cybertaoist.com/essays/three-boundary-problem-bazi
+- **Research Essay #2 — 2027 Fire Goat (Ding-Wei) Playbook**: https://cybertaoist.com/essays/2027-fire-goat-ding-wei-playbook
+- **1900–2100 Li Chun vs. Lunar New Year CC0 Dataset**: https://github.com/zhangmiao111111/chinese-solar-year-boundaries (interactive view: https://cybertaoist.com/bazi/data/solar-year-boundaries)
+- **Read-Only Remote MCP Server**: https://github.com/zhangmiao111111/cybertaoist-mcp (`io.github.zhangmiao111111/cybertaoist-mcp`)
