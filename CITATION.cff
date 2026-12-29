@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "True Solar Time for BaZi (Four Pillars) & Zi Wei Dou Shu"
+message: "If you use this MIT True Solar Time reference implementation, please cite CyberTaoist."
+type: software
+authors:
+  - name: "CyberTaoist"
+    website: "https://cybertaoist.com"
+repository-code: "https://github.com/zhangmiao111111/true-solar-time-bazi"
+url: "https://cybertaoist.com/bazi"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-15"
+keywords:
+  - true-solar-time
+  - apparent-solar-time
+  - equation-of-time
+  - bazi
+  - four-pillars
+  - zi-wei-dou-shu
+  - chinese-astrology
+abstract: >-
+  Zero-dependency TypeScript/JavaScript reference library implementing longitude
+  correction, historical DST removal, and the Equation of Time for Apparent
+  (True) Solar Time calculations in classical Ziping BaZi and Zi Wei Dou Shu.
